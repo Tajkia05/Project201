@@ -1,2 +1,5 @@
 # Project201
-This is a course project
+## The features of my project are
+1. Feature 1
+2. Feature 2
+
